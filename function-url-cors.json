@@ -1,0 +1,16 @@
+{
+  "AuthType": "NONE",
+  "InvokeMode": "BUFFERED",
+  "Cors": {
+    "AllowOrigins": [
+      "*"
+    ],
+    "AllowMethods": [
+      "*"
+    ],
+    "AllowHeaders": [
+      "content-type"
+    ],
+    "MaxAge": 86400
+  }
+}
